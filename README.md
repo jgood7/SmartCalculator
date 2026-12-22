@@ -6,7 +6,9 @@ I have used qwen3:8b for this and the current configuration requires this specif
 This can be quickly set up with the following:
 
   pip install ollama==0.6.5
+  
   ollama pull qwen3:8b
+  
   ollama run qwen3:8b
 
 A user may request any mathematical operation that can be expressed with any operations included in tools.operations.py. Currently that includes the following:
